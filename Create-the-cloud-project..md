@@ -2,7 +2,7 @@
 
 
 ## Creation of the cloud
-1. With a account that allows the use of google cloud go on [console.cloud.google.com/welcome?](console.cloud.google.com/welcome?)
+1. With a account that allows the use of google cloud go on [https://console.cloud.google.com/welcome?](https://console.cloud.google.com/welcome?)
 2. At the top left press `Select a project`
 3. In the top right of the page that just opened select the button `New Project`
 4. put in a name and press `Create`
