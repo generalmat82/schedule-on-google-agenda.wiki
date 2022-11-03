@@ -9,4 +9,8 @@
 5. when the projects is created you will see at the top right `create Project:_project name_` and a button under it select `Select Project` 
 
 ##Adding the Google calendar api
-1. 
+1. Go in the navigation menu at the top left.
+2. in API & Service select `library`
+3. search for "calendar"
+4. select `Google Calendar API`
+5. select `ENABLE`
