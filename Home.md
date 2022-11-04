@@ -11,3 +11,7 @@ Welcome to the schedule-on-google-agenda wiki!
 ***
 
 [adding a test account](https://github.com/generalmat82/schedule-on-google-agenda/wiki/add-a-test-account)
+
+***
+
+[Getting the calendar id](https://github.com/generalmat82/schedule-on-google-agenda/wiki/Get-calendar-id)
