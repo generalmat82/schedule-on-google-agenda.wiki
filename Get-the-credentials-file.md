@@ -1,8 +1,4 @@
-# To get the credential file
-
-***
-
-## Create OAuth consent screen
+# Create OAuth consent screen
 
 1. from the dashboard go in the navigation menu
 2. in `APIs & Services` select `OAuth consent screen`
@@ -19,7 +15,7 @@
 
 ***
 
-## make a new credential and download it
+# make a new credential and download it
 1. in `APIs & Services` select `Credentials`
 2. press `create credentials`
 3. press `OAuth client ID`
