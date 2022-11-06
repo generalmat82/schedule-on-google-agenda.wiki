@@ -15,3 +15,7 @@ Welcome to the schedule-on-google-agenda wiki!
 ***
 
 [Getting the calendar id](https://github.com/generalmat82/schedule-on-google-agenda/wiki/Get-calendar-id)
+
+***
+
+[Requirement](https://github.com/generalmat82/schedule-on-google-agenda/wiki/Get-the-credentials-file)
